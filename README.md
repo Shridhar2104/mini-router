@@ -8,7 +8,7 @@ working program; each one maps to a real component of llm-d-router.
 
 | # | Stage | llm-d-router counterpart | Status |
 |---|---|---|---|
-| 0 | [Fake model server](docs/stages/00-fake-model-server.md) | `llm-d-inference-sim` | in progress |
+| 0 | [Fake model server](docs/stages/00-fake-model-server.md) | `llm-d-inference-sim` | done |
 | 1 | Round-robin proxy + load generator | Envoy without an EPP | |
 | 2 | `Picker` interface | `pkg/epp/scheduling` | |
 | 3 | Metrics scraping data layer, least-queue picker | `pkg/epp/datalayer`, `pkg/epp/datastore` | |
